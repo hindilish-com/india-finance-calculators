@@ -1,0 +1,35 @@
+{
+  "name": "@hindilish-com/india-finance-calculators",
+  "version": "1.0.0",
+  "description": "Zero-dependency open-source Indian personal finance formulas (SIP, EMI, FD, FY 2026-27 New Tax Regime, HRA) and Hindilish MCP client examples.",
+  "type": "module",
+  "main": "./src/finance.mjs",
+  "exports": {
+    ".": "./src/finance.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "example:mcp": "node examples/mcp-client.mjs"
+  },
+  "keywords": [
+    "india",
+    "personal-finance",
+    "sip-calculator",
+    "emi-calculator",
+    "fd-calculator",
+    "income-tax-india",
+    "hra-calculator",
+    "mcp",
+    "hindi"
+  ],
+  "homepage": "https://hindilish.com/tools",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hindilish-com/india-finance-calculators.git"
+  },
+  "author": "Hindilish.com <contact@hindilish.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
